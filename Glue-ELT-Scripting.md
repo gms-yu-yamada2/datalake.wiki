@@ -9,5 +9,5 @@ DataFrameと異なり列ごとのデータ型が異なるものにも柔軟な�
 
 という特徴があるそう
 
-
+# 参考文献
 [AWS GlueのDynamicFrameの動きを見てみる](https://dev.classmethod.jp/articles/aws-glue-dynamicframe/)
